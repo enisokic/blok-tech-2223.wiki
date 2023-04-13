@@ -9,5 +9,8 @@ Niet te ontbreken natuurlijk heb ik Tinder onderzocht. Tinder is DE matching app
 ## Fetchadate
 Fetchadate is een datingsite voor mensen met een huisdier. De eigenaren beheren de account maar gebruiken hun huisdieren als "lokmiddel". Deze app vond ik fijner door de cleane stijl was de compleet overzichtelijke. Wat mij ook opviel is dat ontdekking pagina een filter is, dit vond ik fijn, wat kun je je voorkeuren aangeven. Bij Tinder had je dit namelijk niet echt. De app was duidelijk maar niet met de like knop dit vond ik jammer.
 
+<img src="images/fetcha-ontdekken.png" alt="Fetchadate ontdekken pagina" width="200">
+<img src="images/fetcha-chat.jpg" alt="Fetchadate chat pagina" width="200">
+
 ## Conclusie
 Bij beide apps vond ik het goed dat ze informatie over het profiel direct op de ontdekkings pagina hadden staan. Bij Tinder was dit net prettiger omdat ze iconen gebruikte. Tinder had een goed kleurgebruik in de knoppen en dislike dit wil ik zeker meenemen in mijn eigen app. Ook wil ik rekening houden met kleurgebruik en de app niet te druk maken maar juist overzichtelijk zodat je vooral bij de ontdekkings pagina op een element kan focussen. De berichtenpagina waren bij beide apps overzichtelijk dus hier neem dan ook een voorbeeld van aan.
