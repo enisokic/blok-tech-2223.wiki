@@ -1,4 +1,4 @@
-# Linters
+# ⁉️ Linters
 
 Write about how you implemented linters and how you researched them.
 
