@@ -37,12 +37,12 @@ Dit is mijn requirements list op basis van job story “ Wanneer ik op de app be
 * De gebruiker moet katten kunnen liken of disliken.
 
 
-**1 hiervan is een should**
+**1 hiervan is een should:**
 
 * De gebruiker wilt weten wanneer die een match heeft.
 
 
-**1 hiervan is een could**
+**1 hiervan is een could:**
 
 * De gebruiker wil informatie over de andere katten zien.
 
