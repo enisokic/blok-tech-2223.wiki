@@ -25,6 +25,8 @@ Met de eerste commit wordt duidelijk gemaakt dat de functie compleet werkt. De t
 
 De commits worden altijd doorgevoerd tijdens het afsluiten en als er iets nieuws is toegevoegd aan de code bijv. een werkende functie. Dit voor het geval dat er iets gebeurd met mijn laptop niet al mijn code verloren gaat. P.S. of github en mijn computer moeten tegelijk compleet gaan crashen en alles gedelete hebben.
 
+<img src="images/commits.png" alt="Voorbeeld van commits">
+
 ## Github
 Voor het project heb ik gebruik gemaakt van Github in de terminal en niet van Github desktop. Dit omdat ik van beide geen verstand had en tijdens de les de stappen heb gevolgd van Github terminal. In eerste instantie vond ik dit niet fijn werken omdat ik hiervoor überhaupt niet echt met github heb gewerkt. Nu ik dit wel heb gedaan vind ik github terminal wel fijn en makkelijk.
 
