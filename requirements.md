@@ -1,7 +1,26 @@
 # 📝 Requirements List
 
-Split up your Job Stories in clear technical requirements and create a full requirement list. Try to think mostly in technical requirements. It might be a good idea to 'split' up your requirements list and categorize your requirements based on the MoSCow method.
+Dit is mijn requirements list op basis van job story “ Wanneer ik op de app ben wil ik kunnen matchen met andere katten zodat ik in contact kan komen. “
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/requirement-list
-* https://en.wikipedia.org/wiki/MoSCoW_method
+### Must
+
+* De gebruiker moet katten te zien krijgen die de gebruiker niet eerder heeft geliked of gedisliked.
+
+* De gebruiker moet katten kunnen liken of disliken.
+
+* De gebruiker moet een persoonlijke account hebben.
+
+### Should
+
+* De gebruiker wilt weten wanneer die een match heeft.
+
+### Could
+
+* De gebruiker wil informatie over de andere katten zien.
+
+* De gebruiker wil foto’s van zijn kat kunnen uploaden en updaten.
+
+### Would
+
+* De gebruiker wil katten vinden op basis van aangegeven voorkeuren.
+
