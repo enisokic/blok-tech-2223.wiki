@@ -7,4 +7,4 @@
 * Wanneer ik een match heb wil ik kunnen chatten met de eigenaar om een eventuele afspraak in te plannen.
 * Wanneer ik nieuwe foto’s van mijn kat heb wil ik deze kunnen updaten in de app zodat alle foto’s van nu zijn en up to date zijn.
 
-Uiteindelijk heb ik de job story "Wanneer ik op de app ben wil ik kunnen matchen met andere katten zodat ik in contact kan komen." gekozen. Voor de onderbouwing waarom ik deze job story heb gekozen klik op de link > [onderbouwing job story](google.nl)
+Uiteindelijk heb ik de job story "Wanneer ik op de app ben wil ik kunnen matchen met andere katten zodat ik in contact kan komen." gekozen. Voor de onderbouwing waarom ik deze job story heb gekozen klik op de link > [onderbouwing job story](https://github.com/enisokic/blok-tech-2223/wiki/concept#de-functionaliteit)
