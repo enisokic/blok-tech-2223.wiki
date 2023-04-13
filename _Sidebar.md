@@ -1,7 +1,7 @@
 ## Concept
 * [:bulb: Ideas & Concept](https://github.com/enisokic/blok-tech-2223/wiki/concept)
 * [:briefcase: Job Stories](https://github.com/enisokic/blok-tech-2223/wiki/story)
-* [:pencil: Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
+* [:pencil: Requirements](https://github.com/enisokic/blok-tech-2223/wiki/requirements)
 * [:art: Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
 * [:iphone: Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
 
