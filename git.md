@@ -1,17 +1,11 @@
 # 🗂️ Version Control
 
-Write about how you version control your application.
+## Branches
 
-* Do you use different branches for different features?
-* How do you write your commit messages?
-* When do you commit? 
+### Wat zijn branches?
+In een branche kun je code afzonderlijk bewerken zonder de hoofdcode te beïnvloeden. Hierdoor is het mogelijk om nieuwe functies te ontwikkelen en te experimenteren zonder dat er wat gebeurt met hoofdcode. Hierdoor kun je de in de branche geschreven code ook eerst testen voordat je deze samengevoegd (merged) met de hoofdcode. Hiermee kun je voorkomen dat je de hoofdcode kapot maakt en de stabiliteit van de hoofdcode schaadt. Werken met branches is efficiënter en veiliger.
 
-Additionally you can explain how you use GitHub.
+### Heb ik branches gebruikt?
+Tijdens het individuele gedeelte van dit project werden geen branches gebruikt. Als ik hierop terugkijk zou ik zeker met branches hebben gewerkt. Omdat ik toch merkte dat mijn hoofdcode hiervan meer onstabiel werd. Dit hou ik dus zeker vast voor komende projecten van school en buiten school om. Bij de groepsopdracht merkte ik pas echt wat ik miste toen ik daarbij voor het eerst heb gewerkt in branches. Ook heb ik toen de voordelen hiervan ervaren.
 
-* Do you use the commandline and what commands do you typically use?
-* Do you use a GUI or the version control build into your code editor?
-
-Did you encouter any problems while setting up GitHub?
-
-* Are you using SSH or personal access token?
-* Did you have any merge conflicts or problems when merging?
+<img src="images/test-foto.png" alt="Test foto">
