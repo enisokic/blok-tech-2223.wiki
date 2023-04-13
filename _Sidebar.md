@@ -1,5 +1,5 @@
 ## Concept
-* [:bulb: Ideas & Concept](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
+* [:bulb: Ideas & Concept](https://github.com/enisokic/blok-tech-2223/wiki/ideas-concept)
 * [:briefcase: Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
 * [:pencil: Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
 * [:art: Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
