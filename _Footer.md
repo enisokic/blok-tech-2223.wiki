@@ -1,1 +1,1 @@
-Wiki for Blok Tech | Enis Okic - 500829970 | TEC2
+Wiki for Blok Tech | Enis Okic | TEC2
