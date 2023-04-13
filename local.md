@@ -14,7 +14,7 @@ De volgende extensies gebruik ik:
 <img src="images/ejs-language-support.png" alt="Voorbeeld van EJS language support" width="500">
 
 * **Prettier - Code formatter**, Dit zorgt ervoor dat ik mijn code kan formatteren in een voor mij overzichtelijke manier en ik dus niet meer zoveel hoef te letten op spatiëring (tabs) van mijn code.
-<img src="images/test-foto.png" alt="Test foto" width="500">
+<img src="images/prettier.png" alt="Voorbeeld van prettier" width="500">
 
 De enige instellingen die ik heb veranderd zijn de kleuren want Monokai gaat niet automatisch aan dus deze moest ik aan doen en een kleuren thema kiezen naar wens. Ook heb ik de instellingen van Prettier veranderd omdat deze eerst 4 tabs gebruikte ipv 2 tabs. 
 
