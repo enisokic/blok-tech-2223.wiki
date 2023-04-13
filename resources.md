@@ -33,3 +33,5 @@
 * Ohmyzsh. (z.d.). Wiki Style Guide. GitHub. https://github.com/ohmyzsh/ohmyzsh/wiki/Wiki-Style-Guide
 
 * MDN Web Docs. (z.d.). https://developer.mozilla.org/en-US/
+
+* Natuurlijk ook credits naar de docenten Ivo Nijhuis, Robert Spier en niet te vergeten student assistent Chaz!
