@@ -1,4 +1,4 @@
-# Job Story
+# :briefcase: Job Stories
 
 Write ~5 (or more) Job Stories (to generate ideas) and pick one to continue working on. Also explain what features you looked at from other matching applications. Clearly explain why you decided to pick one Job Story to continue working on as a feature.
 
