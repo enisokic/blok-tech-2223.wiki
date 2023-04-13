@@ -1,7 +1,9 @@
 # 🎨 Design & Styling
 
-Think about the look and feel of your application. Create a moodboard, a brand tile, pick colors, pick typography etc. Look for inspiration online on pinterest or design websites.
+De catmatch app is een matching app waarbij de katten bij elkaar komen spelen. Naar aanleiding van het onderzoek naar andere apps heb ik besloten de app clean te houden in kleurgebruik vooral op de ontdekkings pagina. Toch moet de app liefde uitstralen, het is namelijk niet voor niks dat dit een matching app is. Dit is dan ook de reden dat de app een rode tint gebruikt, de groene tint die ik gebruik in de app is bedoeld om eruit te springen. Zodat de app niet alleen uit rood, wit en zwart bestaat. Het moet natuurlijk wel een aantrekkelijke app worden. De primaire knoppen krijgen ook de kleur groen.
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/mood-board
-* http://styletil.es
+Er is gekozen voor het lettertype poppins, dit als reden dat het lettertype makkelijk leesbaar is en het lettertype clean is. Dit is namelijk een strak lettertype.
+
+Er wordt gebruikgemaakt van ronde hoeken om zachtheid uitstralen en juist geen hardheid. Hardheid past namelijk niet bij liefde. 
+
+De iconen zijn standaard iconen, dit om het duidelijk te maken voor de gebruiker waarvoor de iconen staan en wat de iconen betekenen. Dit is dan ook de reden dat ik niet heb gekozen voor cartoon iconen, de app namelijk ook clean blijven en geen speeltuin worden.
