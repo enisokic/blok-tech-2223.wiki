@@ -1,4 +1,4 @@
-# Concept
+# :bulb: Ideas & Concept
 
 Write about your ideas and concepts you have come up with for the matching application.
 
