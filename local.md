@@ -5,7 +5,7 @@ Tijdens het project heb ik gebruikgemaakt van Visual Studio Code omdat ik in dit
 De volgende extensies gebruik ik:
 
 * **Color Highlight**, door middel van Color Highlight zie ik welke kleur het is als ik een hex code invult of een kleurnaam etc. Zo weet ik ongeveer of ik de juiste kleur heb ingevuld die ik wil hebben.
-<img src="images/test-foto.png" alt="Test foto">
+<img src="images/test-foto.png" alt="Test foto" width="500">
 
 * **Monokai pro**, Deze extensie gebruik ik om mijn kleur thema aan te passen, dit vind ik namelijk beter werken dan de standaard kleur thema van VS code en ook cooler!
 <img src="images/test-foto.png" alt="Test foto">
