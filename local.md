@@ -8,7 +8,7 @@ De volgende extensies gebruik ik:
 <img src="images/color-highlight.png" alt="Voorbeeld van color highlight" width="500">
   
 * **Monokai pro**, Deze extensie gebruik ik om mijn kleur thema aan te passen, dit vind ik namelijk beter werken dan de standaard kleur thema van VS code en ook cooler!
-<img src="images/test-foto.png" alt="Test foto" width="500">
+<img src="images/monokai.png" alt="Voorbeeld van monokai" width="500">
 
 * **EJS language support**, hiermee wordt de code opmaak van EJS verbeterd en krijg ik deze dus in kleuren te zien, dit is overzichtelijker voor mij dan dat alles dezelfde kleur heeft in EJS code. 
 <img src="images/test-foto.png" alt="Test foto" width="500">
