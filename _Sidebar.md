@@ -2,9 +2,9 @@
 * [:bulb: Ideas & Concept](https://github.com/enisokic/blok-tech-2223/wiki/concept)
 * [:briefcase: Job Stories](https://github.com/enisokic/blok-tech-2223/wiki/story)
 * [:pencil: Requirements](https://github.com/enisokic/blok-tech-2223/wiki/requirements)
+* [:mag: App research](https://github.com/enisokic/blok-tech-2223/wiki/app-research)
 * [:art: Design & Styling](https://github.com/enisokic/blok-tech-2223/wiki/design)
 * [:iphone: Interface](https://github.com/enisokic/blok-tech-2223/wiki/interface)
-* [:mag: Interface](https://github.com/enisokic/blok-tech-2223/wiki/app-research)
 
 ## Configuration
 * [:card_index_dividers: Version Control](https://github.com/enisokic/blok-tech-2223/wiki/git)
