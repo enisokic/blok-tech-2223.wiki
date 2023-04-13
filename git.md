@@ -8,7 +8,7 @@ In een branche kun je code afzonderlijk bewerken zonder de hoofdcode te beïnvlo
 ### Heb ik branches gebruikt?
 Tijdens het individuele gedeelte van dit project werden geen branches gebruikt. Als ik hierop terugkijk zou ik zeker met branches hebben gewerkt. Omdat ik toch merkte dat mijn hoofdcode hiervan meer onstabiel werd. Dit hou ik dus zeker vast voor komende projecten van school en buiten school om. Bij de groepsopdracht merkte ik pas echt wat ik miste toen ik daarbij voor het eerst heb gewerkt in branches. Ook heb ik toen de voordelen hiervan ervaren.
 
-<img src="images/test-foto.png" alt="Test foto">
+<img src="images/branches.png" alt="Voorbeeld van branches">
 
 ## Commits
 Tijdens mijn individuele gedeelte heb ik geen gebruik gemaakt van commits. Dit omdat ik dom was en niet echt wist wat commits waren daarom staat er ook bijna overal “init project”. Nu ik weet wat commits zijn zou ik de commit op de volgende manieren schrijven om het duidelijk voor mezelf een andere te houden.
