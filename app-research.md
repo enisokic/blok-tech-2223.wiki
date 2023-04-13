@@ -1,4 +1,4 @@
-# 🔍 Onderzochte apps
+# 🔍 App research
 
 ## Tinder
 Niet te ontbreken natuurlijk heb ik Tinder onderzocht. Tinder is DE matching app voor mensen. Omdat ik privacy van andere gebruikers niet wil schenden heb ik geen originele screenshots van de app in mijn wiki geplaatst. Als eerst heb ik de app gebruikt wat mij direct opviel zijn de vele knoppen op de ontdekkings pagina van de app. Dit bracht mij in verwarring met wat ik nou moet klikken om te liken, disliken gezien er 5 knoppen aanwezig waren. Wat ik wel goed vond van de app is dat de like knop groen is en de dislike knop rood. Hierdoor denk ik bij de dislike knop 2x na voordat ik daadwerkelijk iemand dislike. Verder vond het onduidelijk op welke pagina ik me bevind gezien alleen de icoon in het menu wordt uitgelicht en er geen paginanaam boven de pagina’s staat. De chat pagina is overzichtelijk en alle matches zijn duidelijk op een rijtje. Het kleurgebruik mocht minder heftig want, er zat groen, rood, paars en blauw in, hierdoor kan ik me niet goed focussen op de profielfoto van de desbetreffende persoon.
