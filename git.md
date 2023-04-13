@@ -15,11 +15,13 @@ Tijdens mijn individuele gedeelte heb ik geen gebruik gemaakt van commits. Dit o
 
 Ik zou proberen de commits zo kort mogelijk te houden zodat het niet een lap tekst wordt. De commits zijn Nederlandstalig dit omdat mijn Engels slecht is.. In de commits wordt alleen benoemd welke veranderingen er zijn gedaan zie voorbeelden van de commits:
 
-* Functie liked toegevoegd *werkend*
+* Functie liked toegevoegd "werkend"
 
-* Functie liked toegevoegd *username pushen werkt niet*
+* Functie liked toegevoegd "username pushen werkt niet"
 
-* Functie matchen toegevoegd *werkend met console log*
+* Functie matchen toegevoegd "werkend met console log"
+
+IPV " moet dit een * zijn.
 
 Met de eerste commit wordt duidelijk gemaakt dat de functie compleet werkt. De tweede commit dat er is gewerkt aan de functie maar het pushen van de username nog niet helemaal werkt. De derde commit die functie werkt maar op basis van console.log "gematched" bijv. Dus nog niet op wat die daadwerkelijk moet doen, redirecten naar een andere pagina.
 
