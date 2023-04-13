@@ -12,4 +12,5 @@ Er wordt gebruikgemaakt van ronde hoeken om zachtheid uitstralen en juist geen h
 ## Iconen
 De iconen zijn standaard iconen, dit om het duidelijk te maken voor de gebruiker waarvoor de iconen staan en wat de iconen betekenen. Dit is dan ook de reden dat ik niet heb gekozen voor cartoon iconen, de app namelijk ook clean blijven en geen speeltuin worden.
 
+## Stijling kaart
 <img src="images/styling-card.png" alt="Stylingcard van de app">
