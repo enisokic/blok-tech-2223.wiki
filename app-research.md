@@ -9,7 +9,7 @@ Niet te ontbreken natuurlijk heb ik Tinder onderzocht. Tinder is DE matching app
 ## Fetchadate
 Fetchadate is een datingsite voor mensen met een huisdier. De eigenaren beheren de account maar gebruiken hun huisdieren als "lokmiddel". Deze app vond ik fijner door de cleane stijl was de compleet overzichtelijke. Wat mij ook opviel is dat ontdekking pagina een filter is, dit vond ik fijn, wat kun je je voorkeuren aangeven. Bij Tinder had je dit namelijk niet echt. De app was duidelijk maar niet met de like knop dit vond ik jammer.
 
-<img src="images/fetcha-ontdekken.png" alt="Fetchadate ontdekken pagina" width="200">
+<img src="images/fetcha-ontdekkern.png" alt="Fetchadate ontdekken pagina" width="200">
 <img src="images/fetcha-chat.jpg" alt="Fetchadate chat pagina" width="200">
 
 ## Conclusie
