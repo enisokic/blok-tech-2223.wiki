@@ -1,4 +1,4 @@
-# Version Control
+# 🗂️ Version Control
 
 Write about how you version control your application.
 
