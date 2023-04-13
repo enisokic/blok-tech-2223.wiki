@@ -5,9 +5,13 @@ Tijdens het project heb ik gebruikgemaakt van Visual Studio Code omdat ik in dit
 De volgende extensies gebruik ik:
 
 * **Color Highlight**, door middel van Color Highlight zie ik welke kleur het is als ik een hex code invult of een kleurnaam etc. Zo weet ik ongeveer of ik de juiste kleur heb ingevuld die ik wil hebben.
+<img src="images/test-foto.png" alt="Test foto">
 
 * **Monokai pro**, Deze extensie gebruik ik om mijn kleur thema aan te passen, dit vind ik namelijk beter werken dan de standaard kleur thema van VS code en ook cooler!
+<img src="images/test-foto.png" alt="Test foto">
 
 * **EJS language support**, hiermee wordt de code opmaak van EJS verbeterd en krijg ik deze dus in kleuren te zien, dit is overzichtelijker voor mij dan dat alles dezelfde kleur heeft in EJS code. 
+<img src="images/test-foto.png" alt="Test foto">
 
 * **Prettier - Code formatter**, Dit zorgt ervoor dat ik mijn code kan formatteren in een voor mij overzichtelijke manier en ik dus niet meer zoveel hoef te letten op spatiëring (tabs) van mijn code.
+<img src="images/test-foto.png" alt="Test foto">
