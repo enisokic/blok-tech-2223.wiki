@@ -1,10 +1,13 @@
 # 🤖 Local Dev Environment
 
-Write about your local development set-up.
+Tijdens het project heb ik gebruikgemaakt van Visual Studio Code omdat ik in dit programma werk sinds ik op deze school zit en deze dan ook het meeste vertrouwd voor mij aanvoelt. Wel maak ik gebruik van een aantal extensies om Visual Studio Code gemakkelijker voor mij te maken en meer naar mijn smaak te krijgen. 
 
-* What code editor do you use and why? Tried any different editor?
-* What themes and fonts are you using and why?
-* Do you use any specific extensions that you find handy?
-* Did you tweak your settings.json in your code editor do enable / disable features?
-* Do you have any custom dotfiles?
-* Did you change your CLI (shell), change your prompt, create aliases?
+De volgende extensies gebruik ik:
+
+* **Color Highlight**, door middel van Color Highlight zie ik welke kleur het is als ik een hex code invult of een kleurnaam etc. Zo weet ik ongeveer of ik de juiste kleur heb ingevuld die ik wil hebben.
+
+* **Monokai pro**, Deze extensie gebruik ik om mijn kleur thema aan te passen, dit vind ik namelijk beter werken dan de standaard kleur thema van VS code en ook cooler!
+
+* **EJS language support**, hiermee wordt de code opmaak van EJS verbeterd en krijg ik deze dus in kleuren te zien, dit is overzichtelijker voor mij dan dat alles dezelfde kleur heeft in EJS code. 
+
+* **Prettier - Code formatter**, Dit zorgt ervoor dat ik mijn code kan formatteren in een voor mij overzichtelijke manier en ik dus niet meer zoveel hoef te letten op spatiëring (tabs) van mijn code.
