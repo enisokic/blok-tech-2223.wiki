@@ -1,7 +1,7 @@
 ## Concept
-* [:pencil2: Ideas & Concept](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
-* [:pencil: Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
-* [:white_check_mark: Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
+* [:bulb: Ideas & Concept](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
+* [:briefcase: Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
+* [:pencil: Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
 * [:art: Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
 * [:iphone: Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
 
