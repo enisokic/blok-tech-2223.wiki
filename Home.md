@@ -1,1 +1,1 @@
-Welcome to the blok-tech-2223 wiki!
+Welkom deze wiki gaat over de individuele gedeelte van blok tech 2022 - 2023!
