@@ -52,3 +52,13 @@ Natuurlijk een button om de functie te activeren.
 ```
 <button onclick="getLocation()">Krijg mijn locatie</button>
 ```
+
+## OpenWeatherMap API
+Vervolgens ging ik proberen om de GeoLocation API en de OpenWeatherMap API samen te voegen dit ging lastiger dan gedacht. Hier heb ik opnieuw eerst de documentatie bestudeerd.
+<img width="902" alt="Scherm­afbeelding 2024-05-08 om 04 31 06" src="https://github.com/enisokic/blok-tech-2223/assets/74216949/ac8e8ed0-1911-4efb-922c-dda9d495ce3e">
+
+<img width="1436" alt="Scherm­afbeelding 2024-05-08 om 04 30 45" src="https://github.com/enisokic/blok-tech-2223/assets/74216949/0371eec4-fd01-452e-8f8a-3796c2428029">
+
+
+
+
