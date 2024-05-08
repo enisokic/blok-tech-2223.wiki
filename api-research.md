@@ -7,8 +7,11 @@ In eerste instantie overwoog ik verschillende API's voor mijn applicatie. Ik twi
 Om de beste API voor mijn applicatie te kiezen, heb ik verschillende eisen opgesteld en onderzocht welke API's hier het beste aan voldoen. Ik heb onder andere gekeken naar weather-API, tomorrow weather-API, de Dark Sky API (van Apple) en de OpenWeatherMap API.
 
 <img src="images/screenflow-lofi.png" alt="weather API>
+
 <img src="images/screenflow-lofi.png" alt="tomorrow weather API>
+
 <img src="images/screenflow-lofi.png" alt="de Dark Sky API>
+
 <img src="images/screenflow-lofi.png" alt="OpenWeatherMap API>
 
 
