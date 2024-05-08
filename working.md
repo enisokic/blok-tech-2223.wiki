@@ -12,7 +12,6 @@ Eerst heb ik de documentatie gelezen van GeoLocation zodat ik weet hoe de API we
 ### Starten met de code
 
 Eerst heb ik natuurlijk een nieuw EJS bestand aangemaakt waar het weer getoond moest worden. Hiervoor was er ook een routing nodig zie code.
-
 ```
 app.get("/weer", (req, res) => {
 	try {
@@ -25,3 +24,22 @@ app.get("/weer", (req, res) => {
 
 
 Hierna ben ik begonnen met de functie te schrijven voor GeoLocation. Om deze web API aan te roep en de gegevens op te halen.
+```
+		<script>
+			<!-- Geolocation API aanroepen -->
+			function getLocation() {
+				try {
+					if (navigator.geolocation) {
+						navigator.geolocation.getCurrentPosition(showPosition); // Gegevens verkrijgen
+					}
+				} catch (error) {
+					console.error(error.message);
+				}
+			}
+		
+			function showPosition(position) {
+				console.log("Latitude: " + position.coords.latitude +
+					"Longitude: " + position.coords.longitude); // Verkregen gegevens
+			}
+		</script>
+```
