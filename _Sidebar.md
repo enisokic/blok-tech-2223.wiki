@@ -9,7 +9,7 @@
 ## Frontend
 * [:computer: Api research](https://github.com/enisokic/blok-tech-2223/wiki/api-research)
 * [:hammer_and_wrench: Working on it](https://github.com/enisokic/blok-tech-2223/wiki/working)
-* [:bulb: Reflection](https://github.com/enisokic/blok-tech-2223/wiki/reflection)
+* [:pencil2: Reflection](https://github.com/enisokic/blok-tech-2223/wiki/reflection)
 
 ## Configuration
 * [:card_index_dividers: Version Control](https://github.com/enisokic/blok-tech-2223/wiki/git)
