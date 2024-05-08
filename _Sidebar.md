@@ -7,7 +7,7 @@
 * [:iphone: Interface](https://github.com/enisokic/blok-tech-2223/wiki/interface)
 
 ## Frontend
-* [:computer: Api research](https://github.com/enisokic/blok-tech-2223/wiki/api-research)
+* [:computer: API research](https://github.com/enisokic/blok-tech-2223/wiki/api-research)
 * [:hammer_and_wrench: Working on it](https://github.com/enisokic/blok-tech-2223/wiki/working)
 * [:pencil2: Reflection](https://github.com/enisokic/blok-tech-2223/wiki/reflection)
 
