@@ -1,4 +1,4 @@
-# 💡 Api Research
+# 💻 Api research
 
 ## Ideeën
 De eerste ideeën die ik had opgedaan voor een eventueel concept waren:
