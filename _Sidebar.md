@@ -7,8 +7,8 @@
 * [:iphone: Interface](https://github.com/enisokic/blok-tech-2223/wiki/interface)
 
 ## Frontend
-* [:bulb: Api research](https://github.com/enisokic/blok-tech-2223/wiki/api-research)
-* [:bulb: Working on it](https://github.com/enisokic/blok-tech-2223/wiki/working)
+* [:computer: Api research](https://github.com/enisokic/blok-tech-2223/wiki/api-research)
+* [:hammer_and_wrench: Working on it](https://github.com/enisokic/blok-tech-2223/wiki/working)
 * [:bulb: Reflection](https://github.com/enisokic/blok-tech-2223/wiki/reflection)
 
 ## Configuration
