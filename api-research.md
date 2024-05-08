@@ -40,5 +40,8 @@ OpenWeatherMap API:
 
 * Natuurlijk moest de API volledig of deels gratis zijn.
 
-## De functionaliteit
-Naar aanleiding van mijn job stories. Heb ik de job story “ Wanneer ik op de app ben wil ik kunnen matchen met andere katten zodat ik in contact kan komen. “ gekozen dit houdt dat ik de matching functie ga uitwerken. Deze heb ik gekozen omdat de app niet zonder deze functie zou kunnen. Dit is ook een van de belangrijkste functies waarover de app beschikt.
+## Uiteindelijke keuze
+Na al het onderzoek is mijn keuze gevallen op de OpenWeatherMap API. Dit omdat deze API uitgebreide weergegevens heeft zoals: Huidige weersomstandigheden, voorspellingen voor uren en dagen, luchtkwaliteit etc. Ook is de API wereldwijd beschikbaar en heeft API dus weergegevens van allerlei steden in het buitenland. De API is overigens ook deels gratis en de documentatie is uitgebreid. Dit is zeker fijn voor als ik aan de slag ga met de API. 
+
+## Web API
+Voor de front-end opdracht moest ik ook een web API hebben. Nadat ik even rond heb gekeken op MDN ben ik op de web API GeoLocation gekomen. Deze web API haalt met toestemming de huidige locatie van de gebruiker op. Dus het lijkt mij leuk als ik deze API kan combineren met de weer API. Om de weer te laten op basis van de huidige locatie van de gebruiker.
