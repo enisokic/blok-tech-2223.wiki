@@ -6,6 +6,10 @@
 * [:art: Design & Styling](https://github.com/enisokic/blok-tech-2223/wiki/design)
 * [:iphone: Interface](https://github.com/enisokic/blok-tech-2223/wiki/interface)
 
+## Frontend
+* [:bulb: Research](https://github.com/enisokic/blok-tech-2223/wiki/frontend)
+* [:bulb: Research](https://github.com/enisokic/blok-tech-2223/wiki/frontend)
+
 ## Configuration
 * [:card_index_dividers: Version Control](https://github.com/enisokic/blok-tech-2223/wiki/git)
 * [:robot: Local Dev Environment](https://github.com/enisokic/blok-tech-2223/wiki/local)
