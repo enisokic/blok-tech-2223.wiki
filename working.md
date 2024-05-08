@@ -23,9 +23,9 @@ app.get("/weer", (req, res) => {
 ```
 
 
-Hierna ben ik begonnen met de functie te schrijven voor GeoLocation. Om deze web API aan te roep en de gegevens op te halen.
+
+Hierna ben ik begonnen met de functie te schrijven voor GeoLocation. Om deze web API aan te roep, de gegevens op te halen.
 ```
-		<script>
 			<!-- Geolocation API aanroepen -->
 			function getLocation() {
 				try {
@@ -36,10 +36,19 @@ Hierna ben ik begonnen met de functie te schrijven voor GeoLocation. Om deze web
 					console.error(error.message);
 				}
 			}
-		
+```
+
+
+Vervolgens heb ik console.log gebruikt om te kunnen testen of dit werkt.
+```
 			function showPosition(position) {
 				console.log("Latitude: " + position.coords.latitude +
 					"Longitude: " + position.coords.longitude); // Verkregen gegevens
 			}
-		</script>
+```
+
+
+Natuurlijk een button om de functie te activeren.
+```
+<button onclick="getLocation()">Krijg mijn locatie</button>
 ```
