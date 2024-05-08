@@ -34,4 +34,10 @@
 
 * MDN Web Docs. (z.d.). https://developer.mozilla.org/en-US/
 
+* Weather API (z.d.). https://www.meteomatics.com/en/weather-api/
+
+* Dark Sky (z.d.). https://support.apple.com/en-us/102594
+
+* OpenWeatherMap API (z.d.). https://openweathermap.org/
+
 * Natuurlijk ook credits naar de docenten Ivo Nijhuis, Robert Spier en niet te vergeten student assistent Chaz!
