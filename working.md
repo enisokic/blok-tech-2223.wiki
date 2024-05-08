@@ -9,4 +9,13 @@ Eerst heb ik de documentatie gelezen van GeoLocation zodat ik weet hoe de API we
 
 <img width="1426" alt="Scherm­afbeelding 2024-05-08 om 04 12 01" src="https://github.com/enisokic/blok-tech-2223/assets/74216949/6fd867d1-b0ad-4a9a-9f55-38b11c5cf99f">
 
-### Starten met code
+### Starten met de code
+Eerst heb ik natuurlijk een nieuw EJS bestand aangemaakt waar het weer getoond moest worden. Hiervoor was er ook een routing nodig zie code.
+`// Weer pagina
+app.get("/weer", (req, res) => {
+	try {
+		res.render("weer.ejs");
+	} catch (error) {
+		console.error(error);
+	}
+});`
